@@ -1,0 +1,10 @@
+export { default as NoteIcon } from "./note";
+export { default as ChevronIcon } from "./chevron";
+export { default as FifteenMinutesIcon } from "./fifteen-minutes";
+export { default as FoodIcon } from "./food";
+export { default as InstagramIcon } from "./instagram";
+export { default as LocationIcon } from "./location";
+export { default as TwentyMinutesIcon } from "./twenty-minutes";
+export { default as SearchIcon } from "./search";
+export { default as PlusIcon } from "./plus";
+export { default as TomanIcon } from "./toman";
